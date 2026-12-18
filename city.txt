@@ -1,0 +1,42 @@
+
+15 25
+City_Hospital H
+Central_Hospital H
+North_Area N
+South_Area N
+East_Area N
+West_Area N
+Main_Market N
+City_Center N
+University N
+Airport N
+Bus_Station N
+Fire_Station N
+Police_Station N
+Shopping_Mall N
+Industrial_Area N
+City_Hospital Central_Hospital 4
+City_Hospital North_Area 5
+City_Hospital City_Center 3
+Central_Hospital South_Area 6
+Central_Hospital West_Area 4
+North_Area East_Area 3
+North_Area Main_Market 4
+South_Area City_Center 5
+South_Area Industrial_Area 7
+East_Area Airport 6
+East_Area Shopping_Mall 4
+West_Area Bus_Station 3
+West_Area Police_Station 5
+Main_Market City_Center 2
+Main_Market Shopping_Mall 3
+City_Center University 4
+City_Center Fire_Station 3
+University Airport 8
+University Bus_Station 5
+Airport Industrial_Area 6
+Bus_Station Police_Station 2
+Fire_Station Shopping_Mall 4
+Police_Station Industrial_Area 5
+Shopping_Mall Industrial_Area 3
+Central_Hospital City_Center 7
