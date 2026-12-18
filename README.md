@@ -88,6 +88,50 @@ CityLink/
 └── README.md
 ## City Network Graph
 
+```mermaid
+graph TD
+    CH["City Hospital"]
+    CENH["Central Hospital"]
+    NA["North Area"]
+    SA["South Area"]
+    EA["East Area"]
+    WA["West Area"]
+    MM["Main Market"]
+    CC["City Center"]
+    U["University"]
+    A["Airport"]
+    BS["Bus Station"]
+    FS["Fire Station"]
+    PS["Police Station"]
+    SM["Shopping Mall"]
+    IA["Industrial Area"]
+
+    CH ---|4| CENH
+    CH ---|5| NA
+    CH ---|3| CC
+    CENH ---|6| SA
+    CENH ---|4| WA
+    NA ---|3| EA
+    NA ---|4| MM
+    SA ---|5| CC
+    SA ---|7| IA
+    EA ---|6| A
+    EA ---|4| SM
+    WA ---|3| BS
+    WA ---|5| PS
+    MM ---|2| CC
+    MM ---|3| SM
+    CC ---|4| U
+    CC ---|3| FS
+    U ---|8| A
+    U ---|5| BS
+    A ---|6| IA
+    BS ---|2| PS
+    FS ---|4| SM
+    PS ---|5| IA
+    SM ---|3| IA
+    CENH ---|7| CC
+```
 ## Input Dataset
 The project uses `data/city.txt` as its input file.
 
