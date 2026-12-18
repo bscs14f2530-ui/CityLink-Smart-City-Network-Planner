@@ -63,9 +63,11 @@ The project demonstrates how data structures can solve real-world smart city pla
 
 ## Project Structure
 
+
 CityLink/
 │
 ├── src/
+│   ├── module-info.java
 │   └── citylink/
 │       ├── Main.java
 │       ├── Graph.java
@@ -79,13 +81,25 @@ CityLink/
 │       ├── Kruskal.java
 │       ├── Prim.java
 │       ├── Dijkstra.java
-│       ├── FloydWarshall.java
 │       └── DataLoader.java
 │
 ├── data/
 │   └── city.txt
 │
+├── Screenshots/
+│   ├── ss1.PNG
+│   ├── ss2.PNG
+│   ├── ss3.PNG
+│   ├── ss4.PNG
+│   ├── ss5.PNG
+│   ├── ss6.PNG
+│   ├── ss7.PNG
+│   ├── ss8.PNG
+│   ├── (remaining screenshots)
+│   └── README.md
+│
 └── README.md
+
 ## City Network Graph
 
 ```mermaid
