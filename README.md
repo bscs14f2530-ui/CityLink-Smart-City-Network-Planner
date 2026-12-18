@@ -61,9 +61,10 @@ The project demonstrates how data structures can solve real-world smart city pla
 - Min-Heap
 - Arrays and ArrayLists
 
+
 ## Project Structure
 
-
+```text
 CityLink/
 │
 ├── src/
@@ -94,12 +95,10 @@ CityLink/
 │   ├── ss5.PNG
 │   ├── ss6.PNG
 │   ├── ss7.PNG
-│   ├── ss8.PNG
-│   ├── (remaining screenshots)
-│   └── README.md
+│   └── ss8.PNG
 │
 └── README.md
-
+```
 ## City Network Graph
 
 ```mermaid
